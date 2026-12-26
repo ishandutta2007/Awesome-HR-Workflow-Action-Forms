@@ -68,49 +68,49 @@ The global **Workflow Automation** market (encompassing HR workflows, BPM, and l
 ## 🔓 Open-Source GitHub Projects
 
 - **[n8n (
-8n-io/n8n)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+8n-io/n8n)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code workflow automation platform with built-in form triggers, human-in-the-loop approval steps, and 400+ integrations for HRIS, payroll, and Slack notifications.
 
-- **[Activepieces (ctivepieces/activepieces)](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces (ctivepieces/activepieces)](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   MIT-licensed no-code/low-code business automation tool enabling HR teams to connect dynamic intake forms to multi-step approval and onboarding pipelines.
 
-- **[DocuSeal (docusealco/docuseal)](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal (docusealco/docuseal)](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   AGPL-3.0 open-source document signing and fillable PDF/web form builder enabling HR teams to create interactive Personnel Action Forms, offer letters, and employee sign-offs.
 
-- **[Windmill (windmill-labs/windmill)](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+- **[Windmill (windmill-labs/windmill)](https://github.com/windmill-labs/windmill)** [![GitHub_Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   AGPL-3.0 open-source developer platform generating instant auto-rendered UI forms and multi-step human approval flows from Python, TypeScript, and SQL scripts.
 
-- **[Documenso (documenso/documenso)](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso (documenso/documenso)](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   AGPL-3.0 open-source DocuSign alternative providing reusable HR form templates, sequential multi-approver signing chains, webhook triggers, and cryptographic audit trails.
 
-- **[Formbricks (ormbricks/formbricks)](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks (ormbricks/formbricks)](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   AGPL-3.0 modern open-source form and experience management platform featuring conditional logic, hidden HRIS metadata fields, webhooks, and self-hosted Docker deployment.
 
-- **[Flowable (lowable/flowable-engine)](https://github.com/flowable/flowable-engine)** [![GitHub stars](https://img.shields.io/github/stars/flowable/flowable-engine?style=social&color=white)](https://github.com/flowable/flowable-engine/stargazers)  
+- **[Flowable (lowable/flowable-engine)](https://github.com/flowable/flowable-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/flowable/flowable-engine?style=social&color=white)](https://github.com/flowable/flowable-engine/stargazers)  
   Apache-2.0 lightweight BPMN/CMMN/DMN workflow engine for orchestrating complex multi-level HR approval chains and case management.
 
-- **[Frappe HR (rappe/hrms)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (rappe/hrms)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   GPL-3.0 open-source HRMS and payroll suite with built-in employee lifecycle workflows, leave/expense approvals, and customizable HR forms.
 
-- **[HeyForm (heyform/heyform)](https://github.com/heyform/heyform)** [![GitHub stars](https://img.shields.io/github/stars/heyform/heyform?style=social&color=white)](https://github.com/heyform/heyform/stargazers)  
+- **[HeyForm (heyform/heyform)](https://github.com/heyform/heyform)** [![GitHub_Stars](https://img.shields.io/github/stars/heyform/heyform?style=social&color=white)](https://github.com/heyform/heyform/stargazers)  
   AGPL-3.0 open-source conversational form builder (Typeform/Jotform alternative) supporting multi-step conditional HR intake forms, file uploads, and webhook integrations.
 
-- **[OpenSign (OpenSignLabs/OpenSign)](https://github.com/OpenSignLabs/OpenSign)** [![GitHub stars](https://img.shields.io/github/stars/OpenSignLabs/OpenSign?style=social&color=white)](https://github.com/OpenSignLabs/OpenSign/stargazers)  
+- **[OpenSign (OpenSignLabs/OpenSign)](https://github.com/OpenSignLabs/OpenSign)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenSignLabs/OpenSign?style=social&color=white)](https://github.com/OpenSignLabs/OpenSign/stargazers)  
   AGPL-3.0 self-hosted e-signature and document workflow platform supporting multi-step HR approval routing, custom branding, and tamper-evident PDF completion certificates.
 
-- **[SurveyJS (surveyjs/survey-library)](https://github.com/surveyjs/survey-library)** [![GitHub stars](https://img.shields.io/github/stars/surveyjs/survey-library?style=social&color=white)](https://github.com/surveyjs/survey-library/stargazers)  
+- **[SurveyJS (surveyjs/survey-library)](https://github.com/surveyjs/survey-library)** [![GitHub_Stars](https://img.shields.io/github/stars/surveyjs/survey-library?style=social&color=white)](https://github.com/surveyjs/survey-library/stargazers)  
   MIT-licensed modular JavaScript/React/Vue/Angular dynamic form library and creator for embedding complex conditional HR forms and PDF generators into internal portals.
 
-- **[Camunda (camunda/camunda)](https://github.com/camunda/camunda)** [![GitHub stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
+- **[Camunda (camunda/camunda)](https://github.com/camunda/camunda)** [![GitHub_Stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
   Open-source process orchestration platform for automating high-volume, multi-department HR onboarding, offboarding, and compliance workflows.
 
-- **[Form.io (ormio/formio)](https://github.com/formio/formio)** [![GitHub stars](https://img.shields.io/github/stars/formio/formio?style=social&color=white)](https://github.com/formio/formio/stargazers)  
+- **[Form.io (ormio/formio)](https://github.com/formio/formio)** [![GitHub_Stars](https://img.shields.io/github/stars/formio/formio?style=social&color=white)](https://github.com/formio/formio/stargazers)  
   MIT-licensed enterprise form and data management platform combining a drag-and-drop JSON schema form builder with an automatic REST API and role-based approval permissions.
 
-- **[Docassemble (jhpyle/docassemble)](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble (jhpyle/docassemble)](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   MIT-licensed expert system for guided interviews and document assembly, ideal for generating complex HR policy packets, offer letters, and legal agreements.
 
-- **[Orbeon Forms (orbeon/orbeon-forms)](https://github.com/orbeon/orbeon-forms)** [![GitHub stars](https://img.shields.io/github/stars/orbeon/orbeon-forms?style=social&color=white)](https://github.com/orbeon/orbeon-forms/stargazers)  
+- **[Orbeon Forms (orbeon/orbeon-forms)](https://github.com/orbeon/orbeon-forms)** [![GitHub_Stars](https://img.shields.io/github/stars/orbeon/orbeon-forms?style=social&color=white)](https://github.com/orbeon/orbeon-forms/stargazers)  
   LGPL-2.1 enterprise-grade XForms-based web form solution built for complex government and HR administrative forms featuring conditional sections, repeating grids, and PDF export.
 
 ## 📈 Star History
